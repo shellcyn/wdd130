@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Summit Rapids Adventures for rafting reservations, general information, and help with planning your next
+    white water rafting adventure.">
+    <meta name="author" content="Cynthia Shelley">
+    <title>Contact Us | Summit Rapids Adventures</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/rafting-logo.png" alt="Summit Rapids Adventures rafting company logo">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <main>
+        <div class="contact-info">
+            <h1>Summit Rapids Adventures</h1>
+            <p>007 River Road Rapids, Moab, UT 84532</p>
+            <p>Phone: <a href="tel:+14355550123">(435) 555-0123</a></p>
+            <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+
+        <div class="contact-container">
+            <iframe title="Map of Moab, Utah" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d49911.02359010207!2d-109.58877583822772!3d38.56973790735093!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8747e1e59ab82d8d%3A0xb32b17af1d5c42d!2sMoab%2C%20UT%2084532!5e0!3m2!1sen!2sus!4v1795905640704!5m2!1sen!2sus" width="400" height="300" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <fieldset>
+                    <legend>Message Purpose</legend>
+                    <input type="radio" id="general" name="purpose" value="general">
+                    <label for="general">General Inquiry</label>
+                    <input type="radio" id="reservation" name="purpose" value="reservation">
+                    <label for="reservation">Reservation Question</label>
+                    <input type="radio" id="website" name="purpose" value="website">
+                    <label for="website">Website Suggestion</label>
+                </fieldset>
+
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <div class="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+
+                </div>
+
+                <button type="submit">Send Your Message</button>
+
+            </form>
+        </div>
+
+        <section class="employees">
+            <h2>Meet Our Team</h2>
+
+            <figure>
+                <img src="images/employee 1.png" alt="lead Rafting Guide">
+                <figcaption>Lead Rafting Guide</figcaption>
+            </figure>
+
+            <figure> <img src="images/employee 2.png" alt="Safety Instructor">
+                <figcaption>Safety Instructor</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/employee 3.png" alt="Reservation Manager">
+                <figcaption>Reservation Manager</figcaption>
+            </figure>
+        </section>
+
+
+    </main>
+    <footer>
+        <p>&copy; 2026 | Summit Rapids Adventures | Cynthia Shelley </p>
+
+        <nav class=" socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram">
+            </a>
+
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.png" alt="LinkedIn">
+            </a>
+
+        </nav>
+    </footer>
+</body>
+
+</html>
