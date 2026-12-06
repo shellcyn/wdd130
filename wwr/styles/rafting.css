@@ -61,6 +61,7 @@ article {
     position: absolute;
     top: 30px;
     left: 0;
+    width: 100%;
     text-align: center;
     font-size: 48px;
     color: white;
@@ -255,4 +256,125 @@ footer .socialmedia img {
 .contact-info {
     text-align: center;
     padding: 20px;
+}
+
+.newsletter-signup form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+
+}
+
+.newsletter-signup input[type="text"],
+.newsletter-signup input[type="email"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+
+}
+
+.newsletter-signup button {
+    background-color: #244b36;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter-signup button:hover {
+    background-color: #37694e;
+}
+
+.trip-cta {
+    background-color: #164E63;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.trip-cta a {
+    display: inline-block;
+    background-color: #D9A441;
+    color: #183B35;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.trip-cta h2 {
+    color: white;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 20px;
+    align-items: start;
+}
+
+.home-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    align-items: center;
+}
+
+.home-features img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.trip-packages {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    align-items: start;
+}
+
+.trip-packages img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.trip-packages article {
+    background-color: #F3F0E7;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.trip-comparison {
+    padding: 20px;
+    margin: 20px;
+    background-color: #f3f0e7;
+    border-radius: 10px;
+}
+
+.trip-comparison table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.trip-comparison th {
+    background-color: #164E63;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+.trip-comparison tbody tr:nth-child(even) {
+    background-color: #e5e8e4;
 }
